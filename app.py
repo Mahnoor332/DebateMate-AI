@@ -74,7 +74,7 @@ if st.session_state.debate_started:
                 with st.spinner("AI is thinking..."):
                     response = response = client.chat.completions.create(
                         
-                        model="openai/gpt-oss-120b"",
+                        model="openai/gpt-oss-120b",
                         messages=st.session_state.messages,
                         temperature=0.7
                     )
