@@ -5,7 +5,7 @@ import pandas as pd
 
 # --- CONFIGURATION ---
 # Yahan apni OpenAI API key dalein
-openai.api_key = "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" 
+openai.api_key = "OPENAI_API_KEY" 
 
 st.set_page_config(page_title="DebateMate AI", page_icon="⚖️", layout="wide")
 st.title("DebateMate AI ⚖️")
